@@ -1,0 +1,138 @@
+.task-manager-page {
+    background: var(--ms-bg);
+}
+
+.task-manager-content {
+    display: grid;
+    grid-template-columns: minmax(320px, 420px) minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.assign-task-card,
+.assigned-list-card {
+    width: 100%;
+}
+
+.assign-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.assign-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.assign-form-group label {
+    color: var(--ms-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.assign-input,
+.assign-select,
+.assign-textarea,
+.table-status-select {
+    width: 100%;
+    min-height: 36px;
+    padding: 8px 12px;
+    border: 1px solid var(--ms-border-strong);
+    border-radius: var(--ms-radius);
+    background: var(--ms-surface);
+    color: var(--ms-text);
+    font-size: 14px;
+}
+
+.assign-textarea {
+    resize: vertical;
+    min-height: 104px;
+}
+
+.assign-input:focus,
+.assign-select:focus,
+.assign-textarea:focus,
+.table-status-select:focus {
+    border-color: var(--ms-blue);
+    box-shadow: inset 0 -1px 0 var(--ms-blue);
+}
+
+.assign-button {
+    width: 100%;
+    min-height: 38px;
+    padding: 7px 16px;
+    border: 1px solid var(--ms-blue);
+    border-radius: var(--ms-radius);
+    background: var(--ms-blue);
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.assign-button:hover {
+    background: var(--ms-blue-hover);
+    border-color: var(--ms-blue-hover);
+}
+
+.task-manager-message {
+    margin: 0 0 14px;
+    padding: 10px 12px;
+    border-radius: var(--ms-radius);
+    background: #dff6dd;
+    color: #0b6a0b;
+    font-weight: 600;
+}
+
+.assigned-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.assigned-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 920px;
+}
+
+.assigned-table th,
+.assigned-table td {
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--ms-border);
+    color: var(--ms-text);
+    font-size: 13px;
+    line-height: 1.45;
+    text-align: left;
+    vertical-align: top;
+}
+
+.assigned-table th {
+    background: var(--ms-surface-alt);
+    color: var(--ms-text);
+    font-weight: 600;
+}
+
+.assigned-table tbody tr:hover {
+    background: #eff6fc;
+}
+
+.table-status-select {
+    min-width: 135px;
+    padding: 7px 10px;
+}
+
+@media (max-width: 1100px) {
+    .task-manager-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .assign-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

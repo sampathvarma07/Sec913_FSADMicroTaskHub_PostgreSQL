@@ -1,0 +1,65 @@
+.user-manager-page {
+    margin-left: 0;
+}
+
+.user-manager-content {
+    width: 100%;
+}
+
+.user-manager-card {
+    width: min(100%, 1040px);
+    overflow: hidden;
+}
+
+.users-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.users-table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.users-table th,
+.users-table td {
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--ms-border);
+    color: var(--ms-text);
+    font-size: 13px;
+    line-height: 1.45;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.users-table th {
+    color: var(--ms-text);
+    font-weight: 600;
+    background: var(--ms-surface-alt);
+}
+
+.users-table tbody tr:hover {
+    background: #eff6fc;
+}
+
+.users-table th:first-child,
+.users-table td:first-child,
+.users-table th:nth-child(5),
+.users-table td:nth-child(5),
+.users-table th:nth-child(6),
+.users-table td:nth-child(6) {
+    width: 72px;
+}
+
+.users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 768px) {
+    .user-manager-card {
+        padding: 16px;
+    }
+}

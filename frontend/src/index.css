@@ -1,0 +1,84 @@
+:root {
+  --ms-blue: #1f6feb;
+  --ms-blue-hover: #1557b0;
+  --ms-blue-pressed: #0f3f87;
+  --ms-red: #d13438;
+  --ms-green: #168a62;
+  --ms-orange: #c67812;
+  --ms-teal: #0f766e;
+  --ms-violet: #6d5bd0;
+  --ms-bg: #f5f7fb;
+  --ms-surface: #ffffff;
+  --ms-surface-alt: #f8fafc;
+  --ms-border: #e4e8f0;
+  --ms-border-strong: #b8c1d1;
+  --ms-text: #172033;
+  --ms-text-muted: #667085;
+  --ms-text-subtle: #98a2b3;
+  --ms-sidebar: #101828;
+  --ms-sidebar-hover: #1d2939;
+  --ms-radius: 6px;
+  --ms-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+  --ms-shadow-hover: 0 18px 42px rgba(15, 23, 42, 0.12);
+
+  --primary-color: var(--ms-blue);
+  --secondary-color: var(--ms-green);
+  --text-dark: var(--ms-text);
+  --primary-blue: var(--ms-blue);
+  --primary-green: var(--ms-green);
+  --text-gray: var(--ms-text-muted);
+  --accent-gray: var(--ms-border-strong);
+  --background: var(--ms-surface);
+  --border-gray: var(--ms-border-strong);
+  --error-background: #fde7e9;
+  --border-color: var(--ms-border);
+  --background-secondary: var(--ms-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  font-family: "Segoe UI", "Segoe UI Variable", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  color: var(--ms-text);
+  background: var(--ms-bg);
+}
+
+body {
+  overflow: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  min-height: 32px;
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ms-blue);
+  outline-offset: 2px;
+}
+
+.progress {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: url("/loading.gif") no-repeat center center rgba(255, 255, 255, 0.68);
+  background-size: 48px 48px;
+}

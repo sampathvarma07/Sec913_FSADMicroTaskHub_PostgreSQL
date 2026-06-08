@@ -1,0 +1,171 @@
+.app {
+    width: 100%;
+    min-height: 100vh;
+    background:
+        linear-gradient(135deg, rgba(16, 24, 40, 0.92), rgba(31, 111, 235, 0.78)),
+        url("/taskmanager.png") center/220px repeat,
+        var(--ms-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    position: relative;
+}
+
+.app::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 16% 20%, rgba(255, 255, 255, 0.22), transparent 18%),
+        radial-gradient(circle at 80% 76%, rgba(22, 138, 98, 0.2), transparent 22%);
+    pointer-events: none;
+}
+
+.app .container {
+    width: min(100%, 460px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.96);
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(15, 23, 42, 0.34);
+    position: relative;
+    z-index: 1;
+    backdrop-filter: blur(18px);
+}
+
+.app .container .container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 24px 28px 16px;
+    border-bottom: 1px solid var(--ms-border);
+    background: linear-gradient(180deg, #ffffff, #f8fafc);
+}
+
+.app .container .container-header label {
+    color: var(--ms-text);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.app .container .container-header img {
+    width: 128px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.app .container .container-content {
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+}
+
+.app .container .container-content > label {
+    color: var(--ms-text);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.app .container .container-content .input-group {
+    min-height: 38px;
+    border: 1px solid var(--ms-border-strong);
+    border-radius: var(--ms-radius);
+    margin-bottom: 17px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: var(--ms-surface);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.app .container .container-content .input-group:focus-within {
+    border-color: var(--ms-blue);
+    box-shadow: inset 0 -1px 0 var(--ms-blue);
+}
+
+.app .container .container-content .input-group img {
+    height: 16px;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.72;
+}
+
+.app .container .container-content input,
+.app .container .container-content select {
+    width: 100%;
+    min-height: 38px;
+    border: 0;
+    border-radius: var(--ms-radius);
+    box-sizing: border-box;
+    padding: 0 12px 0 34px;
+    color: var(--ms-text);
+    background: transparent;
+}
+
+.app .container .container-content select {
+    padding-left: 12px;
+}
+
+.app .container .container-content input.error,
+.app .container .container-content select.error {
+    background: var(--error-background);
+}
+
+.app .container .container-content p {
+    text-align: right;
+    margin: -6px 0 14px;
+    color: var(--ms-text-muted);
+    font-size: 13px;
+}
+
+.app .container .container-content label span,
+.app .container .container-content p span {
+    color: var(--ms-blue);
+    font-weight: 600;
+}
+
+.app .container .container-content label span:hover,
+.app .container .container-content p span:hover {
+    cursor: pointer;
+    color: var(--ms-blue-hover);
+}
+
+.app .container .container-content button {
+    min-height: 38px;
+    border: 1px solid var(--ms-blue);
+    border-radius: var(--ms-radius);
+    background: linear-gradient(135deg, var(--ms-blue), #168a62);
+    color: #ffffff;
+    margin-bottom: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 12px 24px rgba(31, 111, 235, 0.22);
+}
+
+.app .container .container-content button:hover {
+    background: linear-gradient(135deg, var(--ms-blue-hover), #106f52);
+    border-color: var(--ms-blue-hover);
+}
+
+.app .container .container-content button:disabled {
+    background: #f3f2f1;
+    border-color: var(--ms-border);
+    color: var(--ms-text-subtle);
+    cursor: not-allowed;
+}
+
+.app .container .container-footer {
+    width: 100%;
+    padding: 12px 16px 16px;
+    color: var(--ms-text-subtle);
+    font-size: 12px;
+    text-align: center;
+    background: #f8fafc;
+}
